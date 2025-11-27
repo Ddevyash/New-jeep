@@ -1,0 +1,333 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    overflow-x: hidden;
+}
+
+body{
+    padding: 0px;
+    margin: 0px;
+    overflow-x: hidden; 
+    font-family: 'robot', sans-serif;
+
+}
+
+/* Navigation */
+
+header{
+    display: flex;
+    position: relative;
+}
+
+header img{
+    width: 60px;
+    padding-top: 20px;
+    padding-left: 50px;
+}
+
+.nav-menu{
+    display: flex;
+    margin-top: 25px;
+    margin-left: 100px;
+}
+
+.home{
+    height: 2px;
+    background-color: rgb(255, 145, 0);
+    width: 30px;
+    position: absolute;
+    top: 55px;
+    left: 575px;
+}
+
+.list{
+    padding-right: 50px;
+    padding-top: 10px;
+    margin-left: 10px;
+}
+
+li{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+    font-family: 'roboto', Arial, Helvetica, sans-serif;
+}
+
+.ham{
+    display: none;
+}
+
+.mobile-home{
+    display: none;
+}
+
+.mobile-menu{
+    display: none;
+}
+
+.cancel{
+    display: none;
+}
+
+
+
+/* Container */
+
+h2{
+    text-align: center;
+    padding-top: 40px;
+    font-size: 40px;
+    font-family: 'roboto', sans-serif;
+
+}
+
+.bio{
+    margin-right: 0px;
+    padding-right: 0px;
+    display: block;
+    width: 1100px !important;
+    font-size: 30px;
+}
+
+p{
+    text-align: center;
+    
+}
+
+.photos{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-top: 50px;
+}
+
+.photos img{
+
+}
+
+.facebook{
+    width: 240px;
+}
+
+.x{
+    width: 240px;
+}
+
+h3{
+    font-size: 35px;
+    width: 550px;
+    font-family: 'roboto', sans-serif;
+    margin-left: 100px;
+    margin-top: 50px;
+}
+
+.note{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-right: 70px;
+    
+}
+
+.note p{
+    text-align:start;
+    margin-top: 30px;
+    margin-left: 100px;
+    margin-bottom: 20px;
+}
+
+.photo-note{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-left: 100px;
+    margin-top: 50px;
+    margin-right: 70px;
+}
+
+.photo-note img{
+    width: 300px;
+}
+
+.photo-note div{
+    margin-left: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (width:414px){
+
+    *{
+        padding: 0px;
+        margin: 0px;
+        overflow-x: hidden;
+    }
+    
+    body{
+        padding: 0px;
+        margin: 0px;
+        overflow-x: hidden;
+        position: relative;
+    
+    }
+    
+    /* Navigation */
+    
+    header{
+        padding: 20px 0px;
+        height: 60px;
+        position: fixed;
+        overflow-y: hidden;
+        background-color: white;
+        width: 414px;
+        box-shadow:  0 8px 8px 8px rgba(0, 0, 0, 0.1);;
+    }
+    
+    
+    
+    .logo{
+        margin-top: 2px;
+        border-radius: 40px;
+        margin-right: 0px;
+        font-family: 'montserrat' !important;
+        border: none;
+        padding: 10px 10px;
+        cursor: pointer;
+        margin-right: 00px;
+        position: absolute;
+        left: 20px;
+        top: 5px;
+    }
+
+
+    .logo-image img{
+        width: 70px;
+        margin-bottom: 20px;
+    }
+
+
+    .logo-title{
+        display: none;
+    }
+    
+    .logo h5{
+        color: black;
+        font-size: 13px;
+        font-weight: bolder;
+        font-family: 'montserrat' !important;
+    }
+    
+    .logo span{
+        color: rgb(186, 124, 10);
+        font-family: 'montserrat' !important;
+    }
+    
+    .naija{
+        padding-left: 5px;
+    }
+    
+    
+    .nav-menu{
+        display: grid;
+        justify-content: flex-end;
+        align-items: center;
+        padding-right: 150px;
+        
+    }
+    
+    .nav-bar{
+        height: 100px;
+    }
+    
+    .home{
+        width: 80px;
+        padding-right: 15px;
+        padding-top: 10px;
+        display: none;
+    }
+    
+    .list{
+        padding-right: 30px;
+        padding-top: 10px;
+        display: none;
+    }
+    
+   
+    a{
+        text-decoration: none;
+        color: black;
+        font-family: 'roboto', Arial, Helvetica, sans-serif;
+    }
+    
+  
+
+    .mobile-menu{
+        display: grid;
+        grid-template-columns: 1fr;
+        margin: 98px 10px 0px 10px;
+        display: none;
+        line-height: 25PX;
+        position: fixed;
+        background-color: rgb(255, 255, 255);
+        width: 230px;
+        border-radius: 10px;
+        padding-left: 160px;
+        border: 2px solid black;
+        padding-bottom: 300px;
+        padding-top: 20px;
+      
+    }
+
+    .mobile-menu a{
+        padding-bottom: 5px;
+    }
+
+    .cancel{
+        width: 30px;
+        margin-left: 15px;
+        margin-top: 5px;
+        display: none;
+        margin-bottom: 5px;
+    }
+
+    .cench{
+        padding-left: 4px;
+    }
+
+
+    .ham{
+        position: fixed;
+        width: 50px;
+        top: 25px; 
+        right: 40px;  
+        display: block;   
+        z-index: 1;
+    }
+
+    .mobile-home{
+        display: block;
+        width: 90px;
+        position: fixed;
+        top: 2px;
+        right: 70px;
+    }
+
+    
+    .home-line{
+        display: none;
+    }
+
+}
